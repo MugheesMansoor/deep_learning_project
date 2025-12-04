@@ -1,0 +1,50 @@
+[
+    {
+        "image_path": "static\\16f8e015-7ee2-410d-b93c-43289661634b_bad_quality_0.jpg",
+        "description": [
+            "That lemon shows signs of **citrus scab**.",
+            "Citrus scab is a fungal disease caused by *Elsinoe fawcettii*.  The characteristic symptom is the development of corky, scabby lesions on the fruit (as seen in the image), leaves, and stems.  These lesions can be small and scattered or large and coalescing, potentially affecting the fruit's marketability and possibly its taste."
+        ],
+        "timestamp": "2025-07-05T19:47:36.490385",
+        "user": "khaburajpoot@gmail.com"
+    },
+    {
+        "image_path": "static\\935c667d-d4a6-4bc1-9432-21d2985e2569_bad_quality_2.jpg",
+        "description": [
+            "That lemon shows signs of **uneven ripening**.  A portion of the lemon remains green while the rest has turned yellow, indicating that the fruit didn't ripen uniformly. This can be caused by several factors, including:",
+            "* **Insufficient sunlight:** Parts of the lemon may have been shaded, preventing proper chlorophyll breakdown and resulting in uneven color development.",
+            "* **Temperature fluctuations:** Inconsistent temperatures during the ripening process can interfere with the fruit's ability to ripen evenly.",
+            "* **Nutrient deficiencies:** Lack of essential nutrients can impact the fruit's development and ripening.",
+            "* **Pest or disease damage:** While not immediately apparent in the image, underlying damage from pests or diseases could have affected ripening.",
+            "The uneven ripening doesn't necessarily mean the lemon is inedible, but it might have a slightly different taste and texture in the green areas compared to the yellow areas."
+        ],
+        "timestamp": "2025-07-05T19:50:25.435238",
+        "user": "khaburajpoot@gmail.com"
+    },
+    {
+        "image_path": "static\\3d530b0f-6a40-4b7b-b88e-b85fc48a30f5_IMG_0674_1.jpg",
+        "description": [
+            "The image is cropped too tightly.  The subject's head and shoulders are visible, but a significant portion of his body is cut off, making the image feel unbalanced and incomplete.  A wider crop would improve the composition."
+        ],
+        "timestamp": "2025-09-15T21:46:22.840403",
+        "user": "khaburajpoot@gmail.com"
+    },
+    {
+        "image_path": "static\\b740ff86-8d6d-43be-9eed-07adcd93cc02_Potato_healthy-76-_0_6833.jpg",
+        "description": [
+            "That potato leaf shows symptoms consistent with **Potato Leaf Roll Virus (PLRV)**.",
+            "The characteristic symptom visible in the image is the **leaf rolling and upward curling**.  While the image doesn't show the extreme rolling often seen, the thickened, stiff, and slightly leathery texture of the leaf is indicative of the virus.  The overall slight discoloration and possibly some minor puckering are also consistent.",
+            "It's important to note that a definitive diagnosis requires more than just an image.  Other factors such as plant history and symptoms on other parts of the plant would aid in confirmation.  However, based solely on the image provided, PLRV is a strong possibility."
+        ],
+        "timestamp": "2025-09-15T21:49:04.025077",
+        "user": "khaburajpoot@gmail.com"
+    },
+    {
+        "image_path": "static\\2b6a6a11-9a78-4942-a816-4f343cf3c815_good_quality_0.jpg",
+        "description": [
+            "That's a lemon showing no visible crop issues.  The lemon appears to be ripe and healthy. There are no obvious signs of disease, pest damage, or other problems."
+        ],
+        "timestamp": "2025-09-19T21:44:34.363827",
+        "user": "khaburajpoot@gmail.com"
+    }
+]
